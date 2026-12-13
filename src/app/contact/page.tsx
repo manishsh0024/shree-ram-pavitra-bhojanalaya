@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { MapPin, Phone, Mail, Clock, MessageCircle, Star } from "lucide-react";
+import Image from "next/image";
+import { MapPin, Phone, Mail, Clock, MessageCircle, Star, ExternalLink } from "lucide-react";
 import { restaurantInfo, SITE_URL } from "@/data/restaurant";
 import ContactForm from "@/components/ContactForm";
 
@@ -30,7 +31,7 @@ export default function ContactPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-14">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12 sm:space-y-14">
         <div className="mx-auto max-w-2xl text-center">
           <span className="inline-block rounded-full bg-secondary px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary-deep">
             Get in Touch
@@ -44,8 +45,31 @@ export default function ContactPage() {
         </div>
 
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-5">
-          {/* Contact Details Column */}
+          {/* Contact Details + Venue Visual Column */}
           <div className="space-y-5 lg:col-span-2">
+            <div className="overflow-hidden rounded-3xl border border-border bg-surface p-2 shadow-xs">
+              <div className="relative aspect-[16/9] overflow-hidden rounded-2xl bg-secondary">
+                <Image
+                  src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041977/widefront_kn0h6f.jpg"
+                  alt="Shree Ram Pavitra Bhojanalaya on Benar Road, Jaipur"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  className="object-cover object-bottom"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+                <div className="absolute bottom-3.5 left-4 right-4 flex items-end justify-between gap-2 text-white">
+                  <div>
+                    <span className="inline-block rounded-full bg-primary px-2.5 py-0.5 text-[11px] font-semibold">
+                      Easy Highway Access &amp; Parking
+                    </span>
+                    <p className="mt-1 font-serif text-base font-bold">
+                      Benar Road, Sarna Doongar, Jaipur
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <div className="rounded-3xl border border-border bg-surface p-6 shadow-xs space-y-5">
               <div className="flex items-start gap-3.5">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary text-primary">
@@ -156,7 +180,7 @@ export default function ContactPage() {
 
         {/* Full Width Map */}
         <div className="overflow-hidden rounded-3xl border border-border bg-surface shadow-xs">
-          <div className="aspect-[16/9] max-h-[460px] w-full">
+          <div className="aspect-[16/10] sm:aspect-[16/9] max-h-[440px] w-full">
             <iframe
               src={restaurantInfo.contact.mapEmbedUrl}
               width="100%"
@@ -167,6 +191,23 @@ export default function ContactPage() {
               referrerPolicy="no-referrer-when-downgrade"
               title="Shree Ram Pavitra Bhojanalaya Google Map"
             />
+          </div>
+          <div className="flex flex-col gap-3 border-t border-border bg-surface p-5 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-start gap-2.5">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+              <p className="text-sm font-medium text-foreground">
+                {restaurantInfo.contact.address}
+              </p>
+            </div>
+            <a
+              href={restaurantInfo.contact.googleMapsLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-10 shrink-0 items-center justify-center gap-1.5 rounded-full bg-secondary px-5 py-2 text-xs font-bold text-primary-deep hover:bg-primary hover:text-white transition-colors"
+            >
+              <span>Open in Google Maps</span>
+              <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </div>

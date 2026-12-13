@@ -36,25 +36,33 @@ export default function GalleryGrid() {
             key={item.id}
             type="button"
             onClick={() => setSelectedIndex(idx)}
-            className="group relative overflow-hidden rounded-3xl border border-border bg-surface text-left shadow-xs transition-all duration-200 hover:-translate-y-1 hover:shadow-xl cursor-pointer focus-visible:outline-2 focus-visible:outline-primary"
+            className="group relative overflow-hidden rounded-3xl border border-border bg-surface p-2 text-left shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 hover:shadow-xl cursor-pointer focus-visible:outline-2 focus-visible:outline-primary"
           >
-            <div className="relative aspect-[4/3] overflow-hidden bg-secondary">
+            <div
+              className={`relative aspect-[4/3] overflow-hidden rounded-2xl ${
+                item.isPortraitPoster ? "bg-[#b81d13]" : "bg-secondary"
+              }`}
+            >
               <Image
                 src={item.url}
                 alt={item.alt}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                className={`${
+                  item.isPortraitPoster
+                    ? "object-contain p-2 transition-transform duration-500 group-hover:scale-105"
+                    : `object-cover ${item.focalClass ?? "object-center"} transition-transform duration-500 group-hover:scale-105`
+                }`}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-80 transition-opacity group-hover:opacity-95" />
-              <span className="absolute right-4 top-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-foreground opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-85 transition-opacity group-hover:opacity-95" />
+              <span className="absolute right-3.5 top-3.5 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/92 text-foreground shadow-xs opacity-90 lg:opacity-0 transition-opacity duration-200 lg:group-hover:opacity-100">
                 <Expand className="h-4 w-4" aria-hidden="true" />
               </span>
-              <div className="absolute bottom-4 left-4 right-4 text-white">
-                <span className="inline-block rounded-full bg-primary px-3 py-1 text-[11px] font-semibold">
+              <div className="absolute bottom-3.5 left-4 right-4 text-white">
+                <span className="inline-block rounded-full bg-primary px-3 py-1 text-[11px] font-semibold shadow-xs">
                   {item.tag}
                 </span>
-                <h3 className="mt-2 font-serif text-lg font-bold">
+                <h3 className="mt-1.5 font-serif text-lg font-bold leading-snug">
                   {item.title}
                 </h3>
               </div>
@@ -96,11 +104,10 @@ export default function GalleryGrid() {
                 type="button"
                 aria-label="Previous image"
                 onClick={() =>
-                  setSelectedIndex(
-                    (prev) =>
-                      prev === null
-                        ? 0
-                        : (prev - 1 + images.length) % images.length
+                  setSelectedIndex((prev) =>
+                    prev === null
+                      ? 0
+                      : (prev - 1 + images.length) % images.length
                   )
                 }
                 className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-black/55 text-white hover:bg-primary cursor-pointer"

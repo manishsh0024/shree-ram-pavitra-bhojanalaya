@@ -391,7 +391,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Dahi Fry",
     description: "Tempered spiced curd curry with curry leaves and cumin",
     category: "Sada/Seasonal Sabji",
-    image: "https://i0.wp.com/anufoodclub.com/wp-content/uploads/2021/09/Dahi-Tadka.jpg",
+    image: "https://hebbarskitchen.com/wp-content/uploads/2020/12/dahi-tadka-recipe-dahi-tikhari-dahi-ka-tadka-tadke-wali-dahi-1-scaled.jpeg",
   },
   {
     id: 43,
@@ -577,7 +577,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Stuffed Naan",
     description: "Soft naan filled with savory spiced stuffing",
     category: "Roti/Nan/Paratha",
-    image: "https://thenirvana.in/uploads/2020/06/21632312_1593481381_stuffed-paneer-naan.jpg",
+    image: "https://i2.wp.com/www.vegrecipesofindia.com/wp-content/uploads/2016/09/paneer-kulcha-recipe.jpg",
   },
   {
     id: 66,
@@ -643,7 +643,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Hyderabadi Veg Biryani",
     description: "Rich dum-style spiced vegetarian Hyderabadi biryani",
     category: "Rice",
-    image: "https://www.jeyashriskitchen.com/wp-content/uploads/2016/01/hyderabadi-dum-biryani.jpg",
+    image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2022/02/biryani-rice-kuska-recipe.jpg",
   },
   {
     id: 74,
@@ -651,7 +651,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Paneer Pulao",
     description: "Aromatic basmati rice tossed with golden paneer cubes",
     category: "Rice",
-    image: "https://manjulaskitchen.com/wp-content/uploads/paneer_pulao-500x500.jpg",
+    image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2024/07/paneer-pulao-recipe.jpg",
   },
   {
     id: 75,
@@ -677,7 +677,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Green Salad",
     description: "Crisp seasonal cucumber, carrot, tomato, and lemon platter",
     category: "Salad/Papad",
-    image: "https://dww3ueizok6z0.cloudfront.net/food/banner/10310-5e3967defec9f28618b721af561214ec11809dd1",
+    image: "https://hebbarskitchen.com/wp-content/uploads/mainPhotos/kachumber-salad-recipe-kuchumber-salad-recipe-onion-cucumber-salad-2.jpeg",
   },
   {
     id: 78,
@@ -735,7 +735,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Boondi Raita",
     description: "Refreshing whipped curd with crisp spiced boondi",
     category: "Raita/Lassi/Chach",
-    image: "https://priyakitchenette.com/wp-content/uploads/2014/09/BOONDI-RAITA-500x500.jpg",
+    image: "https://www.cookwithmanali.com/wp-content/uploads/2022/04/Boondi-Raita.jpg",
   },
   {
     id: 85,
@@ -751,7 +751,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Sweet Lassi",
     description: "Thick chilled churned sweet yogurt drink",
     category: "Raita/Lassi/Chach",
-    image: "https://kfoods.com/images1/newrecipeicon/namkeen-lassi_15289.jpg",
+    image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2022/03/lassi-recipe.jpg",
   },
   {
     id: 87,
@@ -820,7 +820,7 @@ export const restaurantInfo = {
     shortAddress: "Benar Rd, Sarna Doongar, Rajasthan 302012",
     hours: "11:00 AM – 11:40 PM (All Days)",
     mapEmbedUrl:
-      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d686.1643463554026!2d75.71660078113538!3d27.010183378808627!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396dad007e88fc11%3A0x5ffc2aaf3ff7beca!2sShree%20Ram%20Pavitra%20Bhojnalaya!5e1!3m2!1sen!2sin!4v1754038710132!5m2!1sen!2sin",
+      "https://maps.google.com/maps?q=27.0101834,75.7166008+(Shree+Ram+Pavitra+Bhojnalaya)&t=&z=16&ie=UTF8&iwloc=&output=embed",
     googleMapsLink:
       "https://www.google.com/maps/search/?api=1&query=Shree+Ram+Pavitra+Bhojnalaya+Benar+Rd+Sarna+Doongar+Rajasthan+302012",
     googleReviewUrl: "https://g.page/r/Ccq-9z-vKvxfEBM/review",
@@ -832,6 +832,8 @@ export const restaurantInfo = {
       title: "Spacious Family Dining Hall",
       alt: "Family dining hall at Shree Ram Pavitra Bhojanalaya",
       tag: "Family Hall",
+      focalClass: "object-center",
+      isPortraitPoster: false,
     },
     {
       id: 2,
@@ -839,6 +841,8 @@ export const restaurantInfo = {
       title: "Open-Air Evening Seating",
       alt: "Outdoor seating area at Shree Ram Pavitra Bhojanalaya",
       tag: "Outdoor Seating",
+      focalClass: "object-bottom",
+      isPortraitPoster: false,
     },
     {
       id: 3,
@@ -846,6 +850,8 @@ export const restaurantInfo = {
       title: "Comfortable Main Dining Area",
       alt: "Main dining hall interior at Shree Ram Pavitra Bhojanalaya",
       tag: "Main Hall",
+      focalClass: "object-bottom",
+      isPortraitPoster: false,
     },
     {
       id: 4,
@@ -853,6 +859,8 @@ export const restaurantInfo = {
       title: "Highway Front & Parking",
       alt: "Wide front exterior of Shree Ram Pavitra Bhojanalaya on Benar Road",
       tag: "Exterior",
+      focalClass: "object-bottom",
+      isPortraitPoster: false,
     },
     {
       id: 5,
@@ -860,6 +868,8 @@ export const restaurantInfo = {
       title: "Warm Welcoming Entrance",
       alt: "Front entrance of Shree Ram Pavitra Bhojanalaya",
       tag: "Entrance",
+      focalClass: "object-[center_65%]",
+      isPortraitPoster: false,
     },
     {
       id: 6,
@@ -867,6 +877,8 @@ export const restaurantInfo = {
       title: "Traditional Pure Veg Kitchen",
       alt: "Menu and kitchen showcase at Shree Ram Pavitra Bhojanalaya",
       tag: "Kitchen & Menu",
+      focalClass: "object-center",
+      isPortraitPoster: true,
     },
   ],
   testimonials: [

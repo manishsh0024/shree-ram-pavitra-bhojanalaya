@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import { Search, X, Utensils, MessageCircle } from "lucide-react";
 import {
   menuCategories,
@@ -11,9 +11,31 @@ import {
 } from "@/data/restaurant";
 import DishImage from "./DishImage";
 
+const subscribePopState = (callback: () => void) => {
+  window.addEventListener("popstate", callback);
+  return () => window.removeEventListener("popstate", callback);
+};
+
+const getUrlCategorySnapshot = (): "All" | MenuCategory => {
+  const cat = new URLSearchParams(window.location.search).get("category");
+  if (cat && (menuCategories as readonly string[]).includes(cat)) {
+    return cat as "All" | MenuCategory;
+  }
+  return "All";
+};
+
+const getServerCategorySnapshot = (): "All" | MenuCategory => "All";
+
 export default function MenuBrowser() {
-  const [selectedCategory, setSelectedCategory] = useState<"All" | MenuCategory>("All");
+  const urlCategory = useSyncExternalStore(
+    subscribePopState,
+    getUrlCategorySnapshot,
+    getServerCategorySnapshot
+  );
+  const [pickedCategory, setPickedCategory] = useState<"All" | MenuCategory | null>(null);
   const [query, setQuery] = useState("");
+  const selectedCategory = pickedCategory ?? urlCategory;
+  const setSelectedCategory = (cat: "All" | MenuCategory) => setPickedCategory(cat);
 
   const categoryCounts = useMemo(() => {
     const counts: Record<string, number> = { All: menuItems.length };
@@ -40,9 +62,9 @@ export default function MenuBrowser() {
   }, [selectedCategory, query]);
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6 sm:space-y-8">
       {/* Search + Pure Veg Notice Bar */}
-      <div className="flex flex-col gap-4 rounded-3xl border border-border bg-surface p-4 sm:p-5 shadow-xs lg:flex-row lg:items-center lg:justify-between">
+      <div className="flex flex-col gap-3.5 rounded-3xl border border-border bg-surface p-3.5 sm:p-5 shadow-xs lg:flex-row lg:items-center lg:justify-between">
         <div className="relative flex-1 max-w-xl">
           <Search
             className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
@@ -52,7 +74,7 @@ export default function MenuBrowser() {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search dishes in Hindi or English (e.g. Paneer, Thali, Dal, Roti)..."
+            placeholder="Search Paneer, Dal, Roti, Thali..."
             aria-label="Search menu dishes"
             className="h-12 w-full rounded-full border border-border bg-background pl-11 pr-10 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-2 focus:outline-primary/20"
           />
@@ -68,10 +90,10 @@ export default function MenuBrowser() {
           )}
         </div>
 
-        <div className="flex flex-wrap items-center gap-3 text-xs font-semibold">
+        <div className="flex flex-wrap items-center justify-between sm:justify-start gap-2.5 text-xs font-semibold">
           <span className="inline-flex items-center gap-2 rounded-full bg-emerald-50 border border-emerald-200 px-3.5 py-2 text-emerald-800">
             <span className="h-2.5 w-2.5 rounded-full bg-emerald-600" aria-hidden="true" />
-            100% Pure Vegetarian Kitchen
+            100% Pure Veg
           </span>
           <a
             href={`https://wa.me/${restaurantInfo.contact.phoneRaw}?text=${encodeURIComponent(
@@ -87,9 +109,9 @@ export default function MenuBrowser() {
         </div>
       </div>
 
-      {/* Category Filter Pills */}
+      {/* Category Filter Pills (Horizontal scroller on mobile, wrapped on desktop) */}
       <div
-        className="flex flex-wrap justify-center gap-2"
+        className="flex items-center gap-2 overflow-x-auto pb-2 -mx-4 px-4 no-scrollbar md:mx-0 md:px-0 md:flex-wrap md:justify-center"
         role="tablist"
         aria-label="Filter menu by category"
       >
@@ -102,7 +124,7 @@ export default function MenuBrowser() {
               role="tab"
               aria-selected={active}
               onClick={() => setSelectedCategory(category)}
-              className={`min-h-11 cursor-pointer rounded-full px-4 py-2 text-sm font-medium transition-all duration-150 ${
+              className={`min-h-11 shrink-0 cursor-pointer rounded-full px-4 py-2 text-sm font-medium transition-all duration-150 ${
                 active
                   ? "bg-primary text-white font-semibold shadow-sm"
                   : "border border-border bg-surface text-muted-foreground hover:border-primary/40 hover:text-foreground"
@@ -133,7 +155,7 @@ export default function MenuBrowser() {
             </>
           )}
         </p>
-        {query && (
+        {(query || selectedCategory !== "All") && (
           <button
             type="button"
             onClick={() => {
@@ -142,32 +164,32 @@ export default function MenuBrowser() {
             }}
             className="text-xs font-semibold text-primary hover:underline cursor-pointer"
           >
-            Reset filters
+            Show all dishes
           </button>
         )}
       </div>
 
       {/* Dish Grid (Strictly NO Prices) */}
       {filteredItems.length > 0 ? (
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {filteredItems.map((item) => (
             <article
               key={item.id}
-              className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-primary/35 hover:shadow-lg"
+              className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface p-2 shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-primary/35 hover:shadow-lg"
             >
-              <div className="relative aspect-[4/3] overflow-hidden bg-secondary">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-secondary">
                 <DishImage
                   src={item.image}
                   alt={`${item.englishName} (${item.name})`}
-                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-white/92 backdrop-blur-xs px-2.5 py-1 text-[11px] font-semibold text-emerald-800 shadow-xs">
+                <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 backdrop-blur-xs px-2.5 py-1 text-[11px] font-semibold text-emerald-800 shadow-xs">
                   <span className="h-2 w-2 rounded-full bg-emerald-600" aria-hidden="true" />
                   Pure Veg
                 </span>
               </div>
 
-              <div className="flex flex-1 flex-col p-5">
+              <div className="flex flex-1 flex-col px-3 pb-3 pt-4">
                 <span className="mb-2 inline-block w-fit rounded-full bg-secondary px-2.5 py-0.5 text-[11px] font-semibold text-primary-deep">
                   {categoryLabels[item.category]}
                 </span>
@@ -177,7 +199,7 @@ export default function MenuBrowser() {
                 <p className="mt-0.5 text-xs font-semibold tracking-wide text-primary">
                   {item.englishName}
                 </p>
-                <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground line-clamp-3">
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground line-clamp-3">
                   {item.description}
                 </p>
               </div>

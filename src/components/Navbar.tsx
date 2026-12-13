@@ -34,6 +34,7 @@ export default function Navbar() {
               alt={`${restaurantInfo.englishName} Logo`}
               width={48}
               height={48}
+              unoptimized
               priority
               className="h-full w-full object-contain"
             />
