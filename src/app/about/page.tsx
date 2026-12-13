@@ -71,7 +71,7 @@ export default function AboutPage() {
           <div className="grid gap-5">
             <div className="relative aspect-[16/10] overflow-hidden rounded-3xl border-4 border-white shadow-lg">
               <Image
-                src="/images/gallery/familyhall.jpg"
+                src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041987/familyhall_qbpvdj.jpg"
                 alt="Family dining hall at Shree Ram Pavitra Bhojanalaya"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -80,7 +80,7 @@ export default function AboutPage() {
             </div>
             <div className="relative aspect-[16/10] overflow-hidden rounded-3xl border-4 border-white shadow-lg">
               <Image
-                src="/images/widefront.jpg"
+                src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041977/widefront_kn0h6f.jpg"
                 alt="Exterior of Shree Ram Pavitra Bhojanalaya"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"

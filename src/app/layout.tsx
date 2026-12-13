@@ -65,9 +65,9 @@ export const metadata: Metadata = {
       "Pure vegetarian Indian & Rajasthani cuisine served fresh daily from 11:00 AM to 11:40 PM on Benar Rd, Sarna Doongar, Jaipur.",
     images: [
       {
-        url: "/images/widefront.jpg",
-        width: 1600,
-        height: 1200,
+        url: "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041977/widefront_kn0h6f.jpg",
+        width: 1200,
+        height: 900,
         alt: `${restaurantInfo.englishName} Exterior`,
       },
     ],
@@ -77,7 +77,9 @@ export const metadata: Metadata = {
     title: `${restaurantInfo.englishName} | Pure Vegetarian Restaurant`,
     description:
       "Authentic Pure Veg Indian & Rajasthani cuisine on Benar Rd, Sarna Doongar, Jaipur.",
-    images: ["/images/widefront.jpg"],
+    images: [
+      "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041977/widefront_kn0h6f.jpg",
+    ],
   },
   robots: {
     index: true,
@@ -103,11 +105,11 @@ const restaurantJsonLd = {
   alternateName: restaurantInfo.name,
   description: restaurantInfo.shortDescription,
   url: SITE_URL,
-  logo: `${SITE_URL}/images/logo.png`,
+  logo: `${SITE_URL}/images/logo.webp`,
   image: [
-    `${SITE_URL}/images/widefront.jpg`,
-    `${SITE_URL}/images/ramspecial.jpg`,
-    `${SITE_URL}/images/gallery/familyhall.jpg`,
+    "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041977/widefront_kn0h6f.jpg",
+    "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041902/ramspecial_gzg6lo.png",
+    "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041987/familyhall_qbpvdj.jpg",
   ],
   telephone: restaurantInfo.contact.phone,
   email: restaurantInfo.contact.email,

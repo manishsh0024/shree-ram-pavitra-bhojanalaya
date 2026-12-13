@@ -15,7 +15,7 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <div className="h-14 w-14 shrink-0 overflow-hidden rounded-full border border-primary/25 bg-surface p-1 shadow-sm">
                 <Image
-                  src="/images/logo.png"
+                  src="/images/logo.webp"
                   alt={`${restaurantInfo.englishName} Logo`}
                   width={56}
                   height={56}

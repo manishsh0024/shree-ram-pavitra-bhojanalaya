@@ -30,7 +30,7 @@ export default function Navbar() {
         >
           <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-primary/25 bg-secondary/70 p-0.5 shadow-sm transition-transform duration-200 group-hover:scale-105">
             <Image
-              src="/images/logo.png"
+              src="/images/logo.webp"
               alt={`${restaurantInfo.englishName} Logo`}
               width={48}
               height={48}

@@ -35,7 +35,7 @@ export default function HomePage() {
             <div className="absolute left-6 top-12 w-48 -rotate-6 rounded-2xl border-4 border-white bg-white p-1.5 shadow-xl xl:left-8 xl:w-56">
               <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
                 <Image
-                  src="/images/ramspecial.jpg"
+                  src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041902/ramspecial_gzg6lo.png"
                   alt="Sharma Special Paneer"
                   fill
                   priority
@@ -52,7 +52,7 @@ export default function HomePage() {
             <div className="absolute bottom-12 left-10 w-44 rotate-3 rounded-2xl border-4 border-white bg-white p-1.5 shadow-xl xl:left-14 xl:w-52">
               <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
                 <Image
-                  src="/images/gallery/familyhall.jpg"
+                  src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041987/familyhall_qbpvdj.jpg"
                   alt="Family Dining Hall"
                   fill
                   priority
@@ -69,7 +69,7 @@ export default function HomePage() {
             <div className="absolute right-6 top-14 w-48 rotate-6 rounded-2xl border-4 border-white bg-white p-1.5 shadow-xl xl:right-8 xl:w-56">
               <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
                 <Image
-                  src="/images/gallery/outdoorseating.jpg"
+                  src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041946/outdoorseating_pqf7op.jpg"
                   alt="Open-Air Seating"
                   fill
                   priority
@@ -86,7 +86,7 @@ export default function HomePage() {
             <div className="absolute bottom-12 right-10 w-44 -rotate-3 rounded-2xl border-4 border-white bg-white p-1.5 shadow-xl xl:right-14 xl:w-52">
               <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
                 <Image
-                  src="/images/widefront.jpg"
+                  src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041977/widefront_kn0h6f.jpg"
                   alt="Shree Ram Pavitra Bhojanalaya Front"
                   fill
                   priority
@@ -104,7 +104,7 @@ export default function HomePage() {
           <div className="relative z-10 mx-auto max-w-2xl text-center">
             <div className="mx-auto mb-5 flex h-24 w-24 items-center justify-center rounded-full border-2 border-primary/25 bg-white p-1.5 shadow-md">
               <Image
-                src="/images/logo.png"
+                src="/images/logo.webp"
                 alt={`${restaurantInfo.englishName} Official Logo`}
                 width={88}
                 height={88}
@@ -165,19 +165,19 @@ export default function HomePage() {
           <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:hidden">
             {[
               {
-                src: "/images/ramspecial.jpg",
+                src: "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041902/ramspecial_gzg6lo.png",
                 label: "Sharma Special Paneer",
               },
               {
-                src: "/images/gallery/familyhall.jpg",
+                src: "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041987/familyhall_qbpvdj.jpg",
                 label: "Family Hall",
               },
               {
-                src: "/images/gallery/outdoorseating.jpg",
+                src: "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041946/outdoorseating_pqf7op.jpg",
                 label: "Outdoor Seating",
               },
               {
-                src: "/images/widefront.jpg",
+                src: "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041977/widefront_kn0h6f.jpg",
                 label: "Restaurant Front",
               },
             ].map((card) => (
@@ -306,7 +306,7 @@ export default function HomePage() {
           <div className="relative grid grid-cols-2 gap-4">
             <div className="relative aspect-[3/4] overflow-hidden rounded-3xl border-4 border-white shadow-lg">
               <Image
-                src="/images/gallery/front.jpg"
+                src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041979/front_odlhlu.jpg"
                 alt="Front view of Shree Ram Pavitra Bhojanalaya"
                 fill
                 sizes="(max-width: 1024px) 45vw, 25vw"
@@ -315,7 +315,7 @@ export default function HomePage() {
             </div>
             <div className="relative mt-8 aspect-[3/4] overflow-hidden rounded-3xl border-4 border-white shadow-lg">
               <Image
-                src="/images/gallery/normalhall.jpg"
+                src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754042188/normalhall_inrrae.jpg"
                 alt="Clean indoor dining hall"
                 fill
                 sizes="(max-width: 1024px) 45vw, 25vw"
