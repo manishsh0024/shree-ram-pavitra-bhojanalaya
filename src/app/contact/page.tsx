@@ -1,0 +1,175 @@
+import type { Metadata } from "next";
+import { MapPin, Phone, Mail, Clock, MessageCircle, Star } from "lucide-react";
+import { restaurantInfo, SITE_URL } from "@/data/restaurant";
+import ContactForm from "@/components/ContactForm";
+
+export const metadata: Metadata = {
+  title: "Contact, Location & Table Inquiry",
+  description:
+    "Visit or contact Shree Ram Pavitra Bhojanalaya at Benar Rd, Sarna Doongar, Jaipur. Call +91 9358752231 or WhatsApp for family dining, bulk orders, and directions.",
+  alternates: {
+    canonical: "/contact",
+  },
+};
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+    { "@type": "ListItem", position: 2, name: "Contact", item: `${SITE_URL}/contact` },
+  ],
+};
+
+export default function ContactPage() {
+  const whatsappUrl = `https://wa.me/${restaurantInfo.contact.phoneRaw}`;
+
+  return (
+    <div className="golden-hour-glow py-12 sm:py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-14">
+        <div className="mx-auto max-w-2xl text-center">
+          <span className="inline-block rounded-full bg-secondary px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary-deep">
+            Get in Touch
+          </span>
+          <h1 className="mt-3 font-serif text-4xl font-bold text-foreground sm:text-5xl">
+            Contact &amp; Visit Us
+          </h1>
+          <p className="mt-3 text-base text-muted-foreground sm:text-lg">
+            Reach out for family hall inquiries, takeaway orders, directions, or feedback.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-5">
+          {/* Contact Details Column */}
+          <div className="space-y-5 lg:col-span-2">
+            <div className="rounded-3xl border border-border bg-surface p-6 shadow-xs space-y-5">
+              <div className="flex items-start gap-3.5">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary text-primary">
+                  <Phone className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <div>
+                  <h2 className="text-sm font-bold text-foreground">Phone &amp; Reservations</h2>
+                  <a
+                    href={`tel:${restaurantInfo.contact.phone}`}
+                    className="mt-1 block text-base font-semibold text-primary hover:underline"
+                  >
+                    {restaurantInfo.contact.phone}
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3.5">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700">
+                  <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <div>
+                  <h2 className="text-sm font-bold text-foreground">WhatsApp</h2>
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 block text-sm font-medium text-muted-foreground hover:text-primary"
+                  >
+                    Chat on WhatsApp ({restaurantInfo.contact.whatsapp})
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3.5">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary text-primary">
+                  <Mail className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <div>
+                  <h2 className="text-sm font-bold text-foreground">Email</h2>
+                  <a
+                    href={`mailto:${restaurantInfo.contact.email}`}
+                    className="mt-1 block text-sm text-muted-foreground hover:text-primary break-all"
+                  >
+                    {restaurantInfo.contact.email}
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3.5">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary text-primary">
+                  <MapPin className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <div>
+                  <h2 className="text-sm font-bold text-foreground">Address</h2>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    {restaurantInfo.contact.address}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3.5">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary text-primary">
+                  <Clock className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <div>
+                  <h2 className="text-sm font-bold text-foreground">Opening Hours</h2>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    {restaurantInfo.contact.hours}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-2 gap-3">
+              <a
+                href={`tel:${restaurantInfo.contact.phone}`}
+                className="flex min-h-12 items-center justify-center gap-2 rounded-full bg-primary px-4 text-sm font-semibold text-white hover:bg-primary-dark transition-colors"
+              >
+                <Phone className="h-4 w-4" aria-hidden="true" />
+                Call Now
+              </a>
+              <a
+                href={restaurantInfo.contact.googleReviewUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex min-h-12 items-center justify-center gap-2 rounded-full border border-primary/35 bg-surface px-4 text-sm font-semibold text-primary-deep hover:bg-secondary transition-colors"
+              >
+                <Star className="h-4 w-4 fill-primary text-primary" aria-hidden="true" />
+                Google Review
+              </a>
+            </div>
+          </div>
+
+          {/* Inquiry Form */}
+          <div
+            id="inquiry"
+            className="rounded-3xl border border-border bg-surface p-6 sm:p-8 shadow-xs lg:col-span-3"
+          >
+            <h2 className="font-serif text-2xl font-bold text-foreground mb-2">
+              Send a Quick Message
+            </h2>
+            <p className="text-sm text-muted-foreground mb-6">
+              Fill in your details below to send your inquiry straight to our WhatsApp desk.
+            </p>
+            <ContactForm />
+          </div>
+        </div>
+
+        {/* Full Width Map */}
+        <div className="overflow-hidden rounded-3xl border border-border bg-surface shadow-xs">
+          <div className="aspect-[16/9] max-h-[460px] w-full">
+            <iframe
+              src={restaurantInfo.contact.mapEmbedUrl}
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Shree Ram Pavitra Bhojanalaya Google Map"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
