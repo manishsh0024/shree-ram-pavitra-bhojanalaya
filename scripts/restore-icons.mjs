@@ -13,4 +13,4 @@ const restore = (src, targets) => {
 };
 
 restore("assets/logo.b64", ["public/images/logo.webp"]);
-restore("assets/icon.b64", ["public/favicon.png", "src/app/icon.png"]);
+restore("assets/icon.b64", ["public/favicon.png"]);
