@@ -1,6 +1,5 @@
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://shree-ram-pavitra-bhojanalaya.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://shreerampavitrabhojanalaya.in";
 
 export interface MenuItem {
   id: number;

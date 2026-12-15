@@ -92,6 +92,13 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? {
+        verification: {
+          google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
+        },
+      }
+    : {}),
   icons: {
     icon: "/favicon.png",
     apple: "/favicon.png",
@@ -114,7 +121,7 @@ const restaurantJsonLd = {
   telephone: restaurantInfo.contact.phone,
   email: restaurantInfo.contact.email,
   servesCuisine: ["Indian", "Rajasthani", "North Indian", "Pure Vegetarian"],
-  acceptsReservations: "True",
+  acceptsReservations: true,
   hasMenu: `${SITE_URL}/menu`,
   address: {
     "@type": "PostalAddress",
