@@ -3,9 +3,17 @@ import { menuCategories, menuItems, restaurantInfo, SITE_URL } from "@/data/rest
 import MenuBrowser from "@/components/MenuBrowser";
 
 export const metadata: Metadata = {
-  title: "Menu — 91 Pure Vegetarian Dishes",
+  title:
+    "Full Veg Menu — 91 Sabji, Paneer, Dal, Roti & Thali | Jhotwara, Vidyadhar Nagar & Benar Rd Jaipur",
   description:
-    "Explore the complete pure vegetarian menu of Shree Ram Pavitra Bhojanalaya: Paneer Specials, Masala Specials, Seasonal Sabji, Tawa & Tandoori Roti, Rice, Raita, Lassi & Rajasthani Thalis.",
+    "Browse 91 pure vegetarian dishes at Shree Ram Pavitra Bhojanalaya near Jhotwara, Vidyadhar Nagar (Vidhyadhar Nagar) & Benar Rd, Jaipur: Shahi Paneer, Kadai Paneer, Dal Makhani, Dal Baati, Sev Tamatar, Aloo Gobi, Tandoori Roti, Butter Naan & Rajasthani Thali.",
+  keywords: [
+    "Shree Ram Pavitra Bhojanalaya Menu",
+    "Pure Veg Menu Jhotwara Jaipur",
+    "Paneer Sabji Vidyadhar Nagar",
+    "Dal Baati Rajasthani Thali Benar Road",
+    "Veg Dhaba Menu Jaipur",
+  ],
   alternates: {
     canonical: "/menu",
   },
@@ -65,11 +73,21 @@ export default function MenuPage() {
             Our Complete Menu
           </h1>
           <p className="mt-3 text-base text-muted-foreground sm:text-lg">
-            Every dish is prepared fresh to order in our pure vegetarian kitchen using traditional spices and trusted ingredients.
+            Every dish is prepared fresh to order in our pure vegetarian kitchen — loved by guests from Benar Road, Sarna Doongar, Jhotwara, Vidyadhar Nagar, Niwaru Road &amp; Jaipur.
           </p>
         </div>
 
         <MenuBrowser />
+
+        <section className="mt-14 rounded-3xl border border-border bg-surface p-6 sm:p-8 shadow-xs">
+          <h2 className="font-serif text-xl sm:text-2xl font-bold text-foreground">
+            Pure Vegetarian Dining &amp; Fresh Sabji Menu Near Jhotwara, Vidyadhar Nagar &amp; Benar Road
+          </h2>
+          <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">
+            Looking for authentic homemade taste, a hygienic pure veg bhojanalaya, or a family-friendly dhaba near you in Jaipur? Visit{" "}
+            <strong className="text-foreground">Shree Ram Pavitra Bhojanalaya</strong> on Benar Road, Sarna Doongar for hot Tandoori &amp; Tawa Roti, Paneer Butter Masala, Kadai Paneer, Sharma Special Paneer, Malai Kofta, Kaju Curry, Sev Tamatar, Dal Baati, Gatta Masala, Jeera Rice, Boondi Raita, Sweet Lassi, and wholesome Rajasthani Thalis — open daily from 11:00 AM to 11:40 PM.
+          </p>
+        </section>
       </div>
     </div>
   );

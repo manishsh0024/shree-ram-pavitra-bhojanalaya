@@ -5,9 +5,9 @@ import { restaurantInfo, SITE_URL } from "@/data/restaurant";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact, Location & Table Inquiry",
+  title: "Contact, Location & Directions | Benar Rd, Jhotwara & Vidyadhar Nagar Jaipur",
   description:
-    "Visit or contact Shree Ram Pavitra Bhojanalaya at Benar Rd, Sarna Doongar, Jaipur. Call +91 9358752231 or WhatsApp for family dining, bulk orders, and directions.",
+    "Visit or contact Shree Ram Pavitra Bhojanalaya (Pure Veg Restaurant & Family Dhaba) at Benar Rd, Sarna Doongar, near Jhotwara, Vidyadhar Nagar, Niwaru Rd & Kalwar Rd, Jaipur. Call +91 9358752231.",
   alternates: {
     canonical: "/contact",
   },

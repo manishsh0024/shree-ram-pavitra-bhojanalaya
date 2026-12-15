@@ -901,3 +901,77 @@ export const restaurantInfo = {
     },
   ],
 };
+
+export interface LocalArea {
+  name: string;
+  hindi: string;
+  note: string;
+}
+
+export const jaipurServiceAreas: readonly LocalArea[] = [
+  {
+    name: "Benar Road & Sarna Doongar",
+    hindi: "बेनाड़ रोड व सरना डूंगर",
+    note: "Right on Benar Rd with easy highway parking & family hall",
+  },
+  {
+    name: "Jhotwara, Jaipur",
+    hindi: "झोटवाड़ा, जयपुर",
+    note: "Popular nearby pure veg bhojanalaya & family dhaba (~10 min drive)",
+  },
+  {
+    name: "Vidyadhar Nagar (Vidhyadhar Nagar)",
+    hindi: "विद्याधर नगर",
+    note: "Trusted destination for pure veg paneer, dal baati & Rajasthani thali",
+  },
+  {
+    name: "Niwaru Road & Kalwar Road",
+    hindi: "निवारू रोड व कालवाड़ रोड",
+    note: "Fresh tawa/tandoori roti, seasonal sabji & family takeaway",
+  },
+  {
+    name: "Murlipura & Harmada",
+    hindi: "मुरलीपुरा व हरमाड़ा",
+    note: "Hygienic Pavitra vegetarian dining open daily till 11:40 PM",
+  },
+  {
+    name: "Sikar Road & Dadi Ka Phatak",
+    hindi: "सीकर रोड व दादी का फाटक",
+    note: "Highway-friendly pure veg restaurant & dhaba style fresh meals",
+  },
+];
+
+export interface LocalFaq {
+  question: string;
+  answer: string;
+}
+
+export const localFaqs: readonly LocalFaq[] = [
+  {
+    question:
+      "Which is the best pure vegetarian restaurant and family dhaba near Jhotwara, Vidyadhar Nagar, and Benar Road Jaipur?",
+    answer:
+      "Shree Ram Pavitra Bhojanalaya (श्री राम पवित्र भोजनालय) on Benar Rd, Sarna Doongar, Jaipur has served 100% pure vegetarian North Indian and Rajasthani meals for over 35 years. Guests from Jhotwara, Vidyadhar Nagar (Vidhyadhar Nagar), Niwaru Road, Kalwar Road, Murlipura, Harmada, and Sikar Road visit daily for clean family-hall and open-air dhaba-style dining.",
+  },
+  {
+    question:
+      "What Paneer Sabji, Masala Sabji, Dal, Roti, and Thali dishes are available on the menu?",
+    answer:
+      "Our 91-dish pure veg menu includes Paneer Specials (Sharma Special Paneer, Shahi Paneer, Kadai Paneer, Paneer Butter Masala, Matar Paneer, Palak Paneer), Masala Specials (Kaju Curry, Malai Kofta, Dal Makhani, Dal Fry, Chana Masala), Sada & Seasonal Sabjis (Sev Tamatar, Gatta Masala, Aloo Gobi, Bhindi Masala, Mix Veg, Dal Baati), fresh Tawa & Tandoori Roti, Butter Naan, Missi Roti, Jeera Rice, Veg Biryani, Raita, Lassi, and Rajasthani / Shree Ram Special Thalis.",
+  },
+  {
+    question: "What are the opening hours and seating facilities?",
+    answer:
+      "We are open every day from 11:00 AM to 11:40 PM (Monday to Sunday), offering a spacious indoor family dining hall, comfortable main hall, open-air evening seating, and easy Benar Road parking.",
+  },
+  {
+    question: "Do you offer takeaway / parcel and family or group meal inquiries?",
+    answer:
+      "Yes! Freshly packed parcel takeaway orders and family/traveler group seating inquiries can be placed quickly by calling +91 9358752231 or messaging us on WhatsApp.",
+  },
+  {
+    question: "Is the kitchen 100% pure vegetarian ('Pavitra')?",
+    answer:
+      "Yes. Every dish is prepared in a strictly 100% pure vegetarian kitchen with fresh dairy, trusted spices, and traditional homestyle hygiene maintained for 35+ years.",
+  },
+];

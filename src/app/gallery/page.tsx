@@ -3,9 +3,9 @@ import { restaurantInfo, SITE_URL } from "@/data/restaurant";
 import GalleryGrid from "@/components/GalleryGrid";
 
 export const metadata: Metadata = {
-  title: "Dining Halls & Photo Gallery",
+  title: "Dining Halls, Family Seating & Photo Gallery | Jaipur",
   description:
-    "Take a visual tour of Shree Ram Pavitra Bhojanalaya — spacious family dining hall, open-air evening seating, main dining hall, and Benar Road exterior.",
+    "Take a visual tour of Shree Ram Pavitra Bhojanalaya on Benar Road near Jhotwara & Vidyadhar Nagar, Jaipur — spacious family hall, open-air evening seating, main hall, and highway parking.",
   alternates: {
     canonical: "/gallery",
   },

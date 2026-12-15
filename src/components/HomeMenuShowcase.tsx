@@ -29,7 +29,7 @@ export default function HomeMenuShowcase() {
     <div className="space-y-8">
       {/* Category Pills (Single-row swipeable on mobile, centered on desktop) */}
       <div
-        role="tablist"
+        role="group"
         aria-label="Menu category preview"
         className="flex items-center gap-2.5 overflow-x-auto pb-1.5 -mx-4 px-4 no-scrollbar sm:mx-0 sm:px-0 sm:flex-wrap sm:justify-center"
       >
@@ -39,12 +39,11 @@ export default function HomeMenuShowcase() {
             <button
               key={cat}
               type="button"
-              role="tab"
-              aria-selected={isSelected}
+              aria-pressed={isSelected}
               onClick={() => setActiveCategory(cat)}
               className={`min-h-11 shrink-0 cursor-pointer rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-200 ${
                 isSelected
-                  ? "bg-primary text-white shadow-sm"
+                  ? "bg-primary-dark text-white shadow-sm"
                   : "border border-border bg-surface text-muted-foreground hover:border-primary/40 hover:text-foreground"
               }`}
             >

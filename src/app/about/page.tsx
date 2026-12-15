@@ -5,9 +5,9 @@ import { Award, Clock, Leaf, MapPin, ArrowRight } from "lucide-react";
 import { restaurantInfo, SITE_URL } from "@/data/restaurant";
 
 export const metadata: Metadata = {
-  title: "Our Story & 35+ Year Heritage",
+  title: "Our Story & 35+ Year Heritage | Pure Veg Bhojanalaya Jaipur",
   description:
-    "Discover the 35+ year journey of Shree Ram Pavitra Bhojanalaya on Benar Rd, Sarna Doongar, Jaipur — dedicated to pure vegetarian 'Pavitra' dining and warm family hospitality.",
+    "Discover the 35+ year journey of Shree Ram Pavitra Bhojanalaya on Benar Rd, Sarna Doongar, Jaipur — serving Jhotwara, Vidyadhar Nagar & Niwaru Road with pure vegetarian 'Pavitra' dining and family hospitality.",
   alternates: {
     canonical: "/about",
   },

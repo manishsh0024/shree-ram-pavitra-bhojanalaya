@@ -87,7 +87,7 @@ export default function Navbar() {
           </a>
           <Link
             href="/contact#inquiry"
-            className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-primary-dark hover:shadow-md"
+            className="inline-flex items-center gap-2 rounded-full bg-primary-dark px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-primary-deep hover:shadow-md"
           >
             <Sparkles className="h-4 w-4" aria-hidden="true" />
             <span>Visit / Inquire</span>
@@ -141,7 +141,7 @@ export default function Navbar() {
               <Link
                 href="/contact#inquiry"
                 onClick={() => setOpen(false)}
-                className="flex min-h-11 items-center justify-center rounded-full bg-primary px-4 text-sm font-semibold text-white"
+                className="flex min-h-11 items-center justify-center rounded-full bg-primary-dark px-4 text-sm font-semibold text-white hover:bg-primary-deep"
               >
                 Visit / Inquire
               </Link>

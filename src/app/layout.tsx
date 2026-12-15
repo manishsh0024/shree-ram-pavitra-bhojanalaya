@@ -5,7 +5,11 @@ import {
   Noto_Sans_Devanagari,
 } from "next/font/google";
 import "./globals.css";
-import { restaurantInfo, SITE_URL } from "@/data/restaurant";
+import {
+  jaipurServiceAreas,
+  restaurantInfo,
+  SITE_URL,
+} from "@/data/restaurant";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -37,20 +41,28 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${restaurantInfo.englishName} (${restaurantInfo.name}) | Pure Veg Restaurant, Jaipur`,
-    template: `%s | ${restaurantInfo.englishName}`,
+    default: `${restaurantInfo.englishName} (${restaurantInfo.name}) | Pure Veg Restaurant & Dhaba near Jhotwara, Vidyadhar Nagar & Benar Rd, Jaipur`,
+    template: `%s | ${restaurantInfo.englishName} Jaipur`,
   },
   description:
-    "Authentic Pure Vegetarian Indian & Rajasthani restaurant on Benar Rd, Sarna Doongar, Jaipur. Serving Dal Baati, Rajasthani Thali, Paneer Specials & fresh tawa/tandoori breads for 35+ years.",
+    "Best 100% Pure Vegetarian Family Restaurant, Pavitra Bhojanalaya & Hygienic Dhaba near Jhotwara, Vidyadhar Nagar (Vidhyadhar Nagar), Niwaru Rd & Benar Rd, Sarna Doongar, Jaipur. Fresh Paneer Sabji, Dal Baati, Dal Makhani, Seasonal Sabji, Tandoori Roti & Rajasthani Thali.",
   keywords: [
     "Shree Ram Pavitra Bhojanalaya",
     "श्री राम पवित्र भोजनालय",
-    "Pure Veg Restaurant Benar Road Jaipur",
+    "Pure Veg Restaurant Jhotwara Jaipur",
+    "Veg Restaurant Vidyadhar Nagar Jaipur",
+    "Veg Restaurant Vidhyadhar Nagar Jaipur",
+    "Pure Veg Dhaba Benar Road Jaipur",
+    "Best Dabha Near Me Jaipur",
+    "Pavitra Bhojanalaya Near Me",
+    "Family Restaurant Jhotwara Benar Road",
     "Sarna Doongar Vegetarian Restaurant",
+    "Niwaru Road Pure Veg Restaurant",
+    "Kalwar Road Family Dhaba",
     "Rajasthani Thali Jaipur",
-    "Best Pavitra Bhojanalaya Jaipur",
+    "Dal Baati Near Jhotwara",
+    "Shahi Paneer Kadai Paneer Jaipur",
     "Sharma Special Paneer",
-    "Family Restaurant Benar Rd",
   ],
   alternates: {
     canonical: "/",
@@ -60,9 +72,9 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_URL,
     siteName: restaurantInfo.englishName,
-    title: `${restaurantInfo.englishName} | Pure Veg Dining Since 35+ Years`,
+    title: `${restaurantInfo.englishName} | Pure Veg Restaurant & Dhaba near Jhotwara, Vidyadhar Nagar & Benar Rd, Jaipur`,
     description:
-      "Pure vegetarian Indian & Rajasthani cuisine served fresh daily from 11:00 AM to 11:40 PM on Benar Rd, Sarna Doongar, Jaipur.",
+      "Serving Jhotwara, Vidyadhar Nagar, Benar Road & Jaipur for 35+ years with 91 pure vegetarian dishes — Paneer Specials, Seasonal Sabji, Dal Makhani, Tandoori Roti & Rajasthani Thali.",
     images: [
       {
         url: "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041977/widefront_kn0h6f.jpg",
@@ -74,9 +86,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${restaurantInfo.englishName} | Pure Vegetarian Restaurant`,
+    title: `${restaurantInfo.englishName} | Pure Veg Restaurant & Dhaba, Jaipur`,
     description:
-      "Authentic Pure Veg Indian & Rajasthani cuisine on Benar Rd, Sarna Doongar, Jaipur.",
+      "91 Pure Veg dishes near Jhotwara, Vidyadhar Nagar & Benar Rd, Jaipur — Paneer, Dal, Sabji, Roti & Thali.",
     images: [
       "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041977/widefront_kn0h6f.jpg",
     ],
@@ -108,9 +120,15 @@ export const metadata: Metadata = {
 const restaurantJsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
+  additionalType: "https://schema.org/LocalBusiness",
   name: restaurantInfo.englishName,
-  alternateName: restaurantInfo.name,
-  description: restaurantInfo.shortDescription,
+  alternateName: [
+    restaurantInfo.name,
+    "Shree Ram Dhaba Benar Road",
+    "Sharma Dhaba Benar Road Jaipur",
+  ],
+  description:
+    "35+ year trusted 100% Pure Vegetarian Restaurant, Pavitra Bhojanalaya & Family Dhaba on Benar Rd, Sarna Doongar, Jaipur serving Jhotwara, Vidyadhar Nagar, Niwaru Road, Kalwar Road, Murlipura, and Harmada.",
   url: SITE_URL,
   logo: `${SITE_URL}/images/logo.webp`,
   image: [
@@ -120,9 +138,31 @@ const restaurantJsonLd = {
   ],
   telephone: restaurantInfo.contact.phone,
   email: restaurantInfo.contact.email,
-  servesCuisine: ["Indian", "Rajasthani", "North Indian", "Pure Vegetarian"],
+  priceRange: "₹₹",
+  currenciesAccepted: "INR",
+  paymentAccepted: "Cash, UPI, Credit Card, Debit Card",
+  servesCuisine: [
+    "Indian",
+    "Rajasthani",
+    "North Indian",
+    "Pure Vegetarian",
+    "Vegetarian Dhaba",
+  ],
   acceptsReservations: true,
   hasMenu: `${SITE_URL}/menu`,
+  areaServed: [
+    ...jaipurServiceAreas.map((area) => ({
+      "@type": "Place",
+      name: area.name,
+    })),
+    { "@type": "City", name: "Jaipur" },
+  ],
+  knowsAbout: [
+    "Pure Vegetarian Restaurant Jhotwara Jaipur",
+    "Family Dhaba Vidyadhar Nagar Jaipur",
+    "Rajasthani Thali and Dal Baati",
+    "Paneer Special Sabji and Seasonal Indian Sabji",
+  ],
   address: {
     "@type": "PostalAddress",
     streetAddress: "Benar Rd, Sarna Doongar",

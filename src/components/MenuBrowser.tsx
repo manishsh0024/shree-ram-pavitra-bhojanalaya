@@ -101,7 +101,7 @@ export default function MenuBrowser() {
             )}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-white transition-colors hover:bg-primary-dark"
+            className="inline-flex items-center gap-1.5 rounded-full bg-primary-dark px-4 py-2 text-white transition-colors hover:bg-primary-deep"
           >
             <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
             Ask on WhatsApp
@@ -112,7 +112,7 @@ export default function MenuBrowser() {
       {/* Category Filter Pills (Horizontal scroller on mobile, wrapped on desktop) */}
       <div
         className="flex items-center gap-2 overflow-x-auto pb-2 -mx-4 px-4 no-scrollbar md:mx-0 md:px-0 md:flex-wrap md:justify-center"
-        role="tablist"
+        role="group"
         aria-label="Filter menu by category"
       >
         {menuCategories.map((category) => {
@@ -121,12 +121,11 @@ export default function MenuBrowser() {
             <button
               key={category}
               type="button"
-              role="tab"
-              aria-selected={active}
+              aria-pressed={active}
               onClick={() => setSelectedCategory(category)}
               className={`min-h-11 shrink-0 cursor-pointer rounded-full px-4 py-2 text-sm font-medium transition-all duration-150 ${
                 active
-                  ? "bg-primary text-white font-semibold shadow-sm"
+                  ? "bg-primary-dark text-white font-semibold shadow-sm"
                   : "border border-border bg-surface text-muted-foreground hover:border-primary/40 hover:text-foreground"
               }`}
             >
