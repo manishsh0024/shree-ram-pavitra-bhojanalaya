@@ -49,8 +49,8 @@ export const menuItems: MenuItem[] = [
   // Paneer Special
   {
     id: 1,
-    name: "शर्मा स्पेशल पनीर",
-    englishName: "Sharma Special Paneer",
+    name: "श्री राम स्पेशल पनीर",
+    englishName: "Shree Ram Special Paneer",
     description: "Rich and creamy signature house special paneer dish",
     category: "Paneer Special",
     image: "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_1200/v1754041902/ramspecial_gzg6lo.png",
@@ -883,7 +883,7 @@ export const restaurantInfo = {
   testimonials: [
     {
       quote:
-        "Best pure veg food on Benar Road! The Sharma Special Paneer, soft rotis, and Rajasthani Thali taste just like home—fresh, clean, and full of flavor.",
+        "Best pure veg food on Benar Road! The Shree Ram Special Paneer, soft rotis, and Rajasthani Thali taste just like home—fresh, clean, and full of flavor.",
       author: "Family Diner",
       highlight: "Pure Veg & Homestyle Taste",
     },
@@ -957,7 +957,7 @@ export const localFaqs: readonly LocalFaq[] = [
     question:
       "What Paneer Sabji, Masala Sabji, Dal, Roti, and Thali dishes are available on the menu?",
     answer:
-      "Our 91-dish pure veg menu includes Paneer Specials (Sharma Special Paneer, Shahi Paneer, Kadai Paneer, Paneer Butter Masala, Matar Paneer, Palak Paneer), Masala Specials (Kaju Curry, Malai Kofta, Dal Makhani, Dal Fry, Chana Masala), Sada & Seasonal Sabjis (Sev Tamatar, Gatta Masala, Aloo Gobi, Bhindi Masala, Mix Veg, Dal Baati), fresh Tawa & Tandoori Roti, Butter Naan, Missi Roti, Jeera Rice, Veg Biryani, Raita, Lassi, and Rajasthani / Shree Ram Special Thalis.",
+      "Our 91-dish pure veg menu includes Paneer Specials (Shree Ram Special Paneer, Shahi Paneer, Kadai Paneer, Paneer Butter Masala, Matar Paneer, Palak Paneer), Masala Specials (Kaju Curry, Malai Kofta, Dal Makhani, Dal Fry, Chana Masala), Sada & Seasonal Sabjis (Sev Tamatar, Gatta Masala, Aloo Gobi, Bhindi Masala, Mix Veg, Dal Baati), fresh Tawa & Tandoori Roti, Butter Naan, Missi Roti, Jeera Rice, Veg Biryani, Raita, Lassi, and Rajasthani / Shree Ram Special Thalis.",
   },
   {
     question: "What are the opening hours and seating facilities?",

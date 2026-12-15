@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     "Rajasthani Thali Jaipur",
     "Dal Baati Near Jhotwara",
     "Shahi Paneer Kadai Paneer Jaipur",
-    "Sharma Special Paneer",
+    "Shree Ram Special Paneer",
   ],
   alternates: {
     canonical: "/",

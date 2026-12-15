@@ -61,7 +61,7 @@ export default function HomePage() {
               <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
                 <Image
                   src="https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041902/ramspecial_gzg6lo.png"
-                  alt="Sharma Special Paneer"
+                  alt="Shree Ram Special Paneer"
                   fill
                   priority
                   sizes="224px"
@@ -69,7 +69,7 @@ export default function HomePage() {
                 />
               </div>
               <p className="mt-1.5 text-center text-[11px] font-semibold text-foreground">
-                Sharma Special Paneer
+                Shree Ram Special Paneer
               </p>
             </div>
 
@@ -195,7 +195,7 @@ export default function HomePage() {
             {[
               {
                 src: "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041902/ramspecial_gzg6lo.png",
-                label: "Sharma Special Paneer",
+                label: "Shree Ram Special Paneer",
               },
               {
                 src: "https://res.cloudinary.com/drbuztqdo/image/upload/f_auto,q_auto,w_800/v1754041987/familyhall_qbpvdj.jpg",
