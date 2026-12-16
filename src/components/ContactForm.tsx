@@ -154,7 +154,7 @@ export default function ContactForm() {
 
       <button
         type="submit"
-        className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-primary-dark hover:shadow-md"
+        className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-primary-dark px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-primary-deep hover:shadow-md"
       >
         <MessageCircle className="h-4 w-4" aria-hidden="true" />
         <span>Send Inquiry via WhatsApp</span>

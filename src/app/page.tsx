@@ -283,7 +283,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:items-end md:text-left">
             <div className="max-w-2xl">
-              <span className="inline-block rounded-full bg-surface px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-primary border border-primary/20">
+              <span className="inline-block rounded-full bg-surface px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-primary-deep border border-primary/20">
                 Chef&apos;s Favorites
               </span>
               <h2 className="mt-2.5 font-serif text-3xl font-bold text-foreground sm:text-4xl">
@@ -321,7 +321,7 @@ export default function HomePage() {
                     <span className="h-2 w-2 rounded-full bg-emerald-600" aria-hidden="true" />
                     Pure Veg
                   </span>
-                  <span className="absolute bottom-3 left-3 inline-flex items-center gap-1 rounded-full bg-primary/95 px-3 py-1 text-[11px] font-bold text-white shadow-xs">
+                  <span className="absolute bottom-3 left-3 inline-flex items-center gap-1 rounded-full bg-primary-dark px-3 py-1 text-[11px] font-bold text-white shadow-xs">
                     <Sparkles className="h-3 w-3" aria-hidden="true" />
                     {idx === 0 ? "House Signature" : "Royal Platter"}
                   </span>
@@ -335,7 +335,7 @@ export default function HomePage() {
                     <h3 className="mt-3 font-serif text-2xl font-bold text-foreground leading-snug">
                       {dish.name}
                     </h3>
-                    <p className="mt-0.5 text-xs font-semibold uppercase tracking-wide text-primary">
+                    <p className="mt-0.5 text-xs font-semibold uppercase tracking-wide text-primary-dark">
                       {dish.englishName}
                     </p>
                     <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">
@@ -386,7 +386,7 @@ export default function HomePage() {
                     Pure Veg
                   </span>
                   <div className="absolute bottom-2.5 left-3 right-3 text-white">
-                    <span className="inline-block rounded-full bg-primary/90 px-2.5 py-0.5 text-[10px] font-semibold">
+                    <span className="inline-block rounded-full bg-primary-dark px-2.5 py-0.5 text-[10px] font-semibold">
                       {dish.category}
                     </span>
                     <h3 className="mt-1 truncate font-serif text-lg font-bold leading-snug">
@@ -443,7 +443,7 @@ export default function HomePage() {
           </div>
 
           <div className="space-y-6">
-            <span className="text-xs font-bold uppercase tracking-widest text-primary">
+            <span className="text-xs font-bold uppercase tracking-widest text-primary-dark">
               Our Heritage
             </span>
             <h2 className="font-serif text-3xl font-bold text-foreground sm:text-4xl leading-tight">
@@ -458,13 +458,13 @@ export default function HomePage() {
 
             <div className="grid grid-cols-2 gap-4 pt-2">
               <div className="rounded-2xl border border-border bg-secondary/50 p-4">
-                <p className="font-serif text-2xl font-bold text-primary">35+ Years</p>
+                <p className="font-serif text-2xl font-bold text-primary-dark">35+ Years</p>
                 <p className="mt-1 text-xs font-medium text-muted-foreground">
                   Trusted Family Hospitality
                 </p>
               </div>
               <div className="rounded-2xl border border-border bg-secondary/50 p-4">
-                <p className="font-serif text-2xl font-bold text-primary">100% Pure</p>
+                <p className="font-serif text-2xl font-bold text-primary-dark">100% Pure</p>
                 <p className="mt-1 text-xs font-medium text-muted-foreground">
                   Fresh Daily Ingredients
                 </p>
@@ -488,7 +488,7 @@ export default function HomePage() {
       <section className="border-y border-border/70 bg-secondary/35 py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto mb-10 max-w-2xl text-center">
-            <span className="text-xs font-bold uppercase tracking-widest text-primary">
+            <span className="text-xs font-bold uppercase tracking-widest text-primary-dark">
               Freshly Prepared Daily
             </span>
             <h2 className="mt-2 font-serif text-3xl font-bold text-foreground sm:text-4xl">
@@ -508,7 +508,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end mb-10">
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-primary">
+              <span className="text-xs font-bold uppercase tracking-widest text-primary-dark">
                 Spaces &amp; Vibe
               </span>
               <h2 className="mt-2 font-serif text-3xl font-bold text-foreground sm:text-4xl">
@@ -517,7 +517,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/gallery"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary-dark hover:underline"
             >
               <span>View Full Gallery</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -547,7 +547,7 @@ export default function HomePage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-3.5 text-white">
-                    <span className="inline-block rounded-full bg-primary/95 px-2.5 py-0.5 text-[11px] font-semibold">
+                    <span className="inline-block rounded-full bg-primary-dark px-2.5 py-0.5 text-[11px] font-semibold">
                       {img.tag}
                     </span>
                     <p className="mt-1 font-serif text-base font-bold leading-snug">
@@ -565,7 +565,7 @@ export default function HomePage() {
       <section className="border-y border-border/70 bg-secondary/45 py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center mb-12">
-            <span className="text-xs font-bold uppercase tracking-widest text-primary">
+            <span className="text-xs font-bold uppercase tracking-widest text-primary-dark">
               Atithi Devo Bhava
             </span>
             <h2 className="mt-2 font-serif text-3xl font-bold text-foreground sm:text-4xl">
@@ -580,7 +580,7 @@ export default function HomePage() {
                 className="flex flex-col justify-between rounded-3xl border border-border bg-surface p-6 shadow-xs"
               >
                 <div>
-                  <div className="mb-3 flex gap-1 text-primary" aria-label="5 stars">
+                  <div role="img" className="mb-3 flex gap-1 text-primary" aria-label="5 stars">
                     {Array.from({ length: 5 }).map((_, i) => (
                       <Star
                         key={i}
@@ -694,7 +694,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:items-start">
             <div className="space-y-6">
               <div>
-                <span className="text-xs font-bold uppercase tracking-widest text-primary">
+                <span className="text-xs font-bold uppercase tracking-widest text-primary-dark">
                   Visit Us Today
                 </span>
                 <h2 className="mt-2 font-serif text-3xl font-bold text-foreground sm:text-4xl">

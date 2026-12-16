@@ -88,7 +88,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Paneer Bhurji",
     description: "Freshly grated paneer tossed with onion, tomato, and masala",
     category: "Paneer Special",
-    image: "https://www.cubesnjuliennes.com/wp-content/uploads/2021/03/Paneer-Bhurji.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4eUPIxCrX2W6nU4DQy_1_oB2LA33u_OZslv2-Z7IxH2M5pP_kBFvqcdc&s=10",
   },
   {
     id: 6,
@@ -96,7 +96,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Shahi Paneer",
     description: "Royal paneer curry with smooth cream and aromatic spices",
     category: "Paneer Special",
-    image: "https://tiffinandteaofficial.com/wp-content/uploads/2020/07/Untitled-1.jpg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtsAw5JTAntU9lN3iq9ITE3il1N9_k0wTju_OITjp66cyKu4r9Tp87pJXEEIlgh5dCj6MADPvdBYvxKNIkC06fI4N7us7d9z7PXlF2mR8&s=10",
     featured: true,
   },
   {
