@@ -5,9 +5,9 @@ import { restaurantInfo, SITE_URL } from "@/data/restaurant";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact, Location & Directions | Benar Rd, Jhotwara & Vidyadhar Nagar Jaipur",
+  title: "Contact & Directions — Benar Rd",
   description:
-    "Visit or contact Shree Ram Pavitra Bhojanalaya (Pure Veg Restaurant & Family Dhaba) at Benar Rd, Sarna Doongar, near Jhotwara, Vidyadhar Nagar, Niwaru Rd & Kalwar Rd, Jaipur. Call +91 9358752231.",
+    "Visit Shree Ram Pavitra Bhojanalaya on Benar Rd, Sarna Doongar near Jhotwara, Vidyadhar Nagar & Kalwar Rd, Jaipur. Open 11 AM–11 PM. Call +91 9358752231.",
   alternates: {
     canonical: "/contact",
   },
@@ -59,7 +59,7 @@ export default function ContactPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
                 <div className="absolute bottom-3.5 left-4 right-4 flex items-end justify-between gap-2 text-white">
                   <div>
-                    <span className="inline-block rounded-full bg-primary px-2.5 py-0.5 text-[11px] font-semibold">
+                    <span className="inline-block rounded-full bg-primary-dark px-2.5 py-0.5 text-[11px] font-semibold">
                       Easy Highway Access &amp; Parking
                     </span>
                     <p className="mt-1 font-serif text-base font-bold">
@@ -79,7 +79,7 @@ export default function ContactPage() {
                   <h2 className="text-sm font-bold text-foreground">Phone &amp; Reservations</h2>
                   <a
                     href={`tel:${restaurantInfo.contact.phone}`}
-                    className="mt-1 block text-base font-semibold text-primary hover:underline"
+                    className="mt-1 block text-base font-semibold text-primary-dark hover:underline"
                   >
                     {restaurantInfo.contact.phone}
                   </a>
@@ -146,7 +146,7 @@ export default function ContactPage() {
             <div className="grid grid-cols-2 gap-3">
               <a
                 href={`tel:${restaurantInfo.contact.phone}`}
-                className="flex min-h-12 items-center justify-center gap-2 rounded-full bg-primary px-4 text-sm font-semibold text-white hover:bg-primary-dark transition-colors"
+                className="flex min-h-12 items-center justify-center gap-2 rounded-full bg-primary-dark px-4 text-sm font-semibold text-white hover:bg-primary-deep transition-colors"
               >
                 <Phone className="h-4 w-4" aria-hidden="true" />
                 Call Now

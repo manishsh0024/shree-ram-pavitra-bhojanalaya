@@ -44,6 +44,7 @@ export default function DishImage({
         src={src}
         alt={alt}
         loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : undefined}
         decoding="async"
         referrerPolicy="no-referrer"
         onError={() => setFailedSrc(src)}

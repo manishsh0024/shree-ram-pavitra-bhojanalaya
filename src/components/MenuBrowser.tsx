@@ -161,7 +161,7 @@ export default function MenuBrowser() {
               setQuery("");
               setSelectedCategory("All");
             }}
-            className="text-xs font-semibold text-primary hover:underline cursor-pointer"
+            className="text-xs font-semibold text-primary-dark hover:underline cursor-pointer"
           >
             Show all dishes
           </button>
@@ -171,7 +171,7 @@ export default function MenuBrowser() {
       {/* Dish Grid (Strictly NO Prices) */}
       {filteredItems.length > 0 ? (
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {filteredItems.map((item) => (
+          {filteredItems.map((item, idx) => (
             <article
               key={item.id}
               className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface p-2 shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-primary/35 hover:shadow-lg"
@@ -180,6 +180,7 @@ export default function MenuBrowser() {
                 <DishImage
                   src={item.image}
                   alt={`${item.englishName} (${item.name})`}
+                  priority={idx < 4}
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 backdrop-blur-xs px-2.5 py-1 text-[11px] font-semibold text-emerald-800 shadow-xs">
@@ -195,7 +196,7 @@ export default function MenuBrowser() {
                 <h2 className="font-serif text-xl font-bold text-foreground leading-snug">
                   {item.name}
                 </h2>
-                <p className="mt-0.5 text-xs font-semibold tracking-wide text-primary">
+                <p className="mt-0.5 text-xs font-semibold tracking-wide text-primary-dark">
                   {item.englishName}
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground line-clamp-3">

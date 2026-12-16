@@ -41,11 +41,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${restaurantInfo.englishName} (${restaurantInfo.name}) | Pure Veg Restaurant & Dhaba near Jhotwara, Vidyadhar Nagar & Benar Rd, Jaipur`,
-    template: `%s | ${restaurantInfo.englishName} Jaipur`,
+    default: `${restaurantInfo.englishName} | Pure Veg Restaurant, Jaipur`,
+    template: `%s | ${restaurantInfo.englishName}`,
   },
   description:
-    "Best 100% Pure Vegetarian Family Restaurant, Pavitra Bhojanalaya & Hygienic Dhaba near Jhotwara, Vidyadhar Nagar (Vidhyadhar Nagar), Niwaru Rd & Benar Rd, Sarna Doongar, Jaipur. Fresh Paneer Sabji, Dal Baati, Dal Makhani, Seasonal Sabji, Tandoori Roti & Rajasthani Thali.",
+    "100% Pure Veg Restaurant & Dhaba on Benar Rd near Jhotwara, Vidyadhar Nagar & Niwaru Rd, Jaipur. Fresh Paneer Sabji, Dal Baati, Tandoori Roti & Thali.",
   keywords: [
     "Shree Ram Pavitra Bhojanalaya",
     "श्री राम पवित्र भोजनालय",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_URL,
     siteName: restaurantInfo.englishName,
-    title: `${restaurantInfo.englishName} | Pure Veg Restaurant & Dhaba near Jhotwara, Vidyadhar Nagar & Benar Rd, Jaipur`,
+    title: `${restaurantInfo.englishName} | Pure Veg Restaurant, Jaipur`,
     description:
       "Serving Jhotwara, Vidyadhar Nagar, Benar Road & Jaipur for 35+ years with 91 pure vegetarian dishes — Paneer Specials, Seasonal Sabji, Dal Makhani, Tandoori Roti & Rajasthani Thali.",
     images: [

@@ -3,10 +3,9 @@ import { menuCategories, menuItems, restaurantInfo, SITE_URL } from "@/data/rest
 import MenuBrowser from "@/components/MenuBrowser";
 
 export const metadata: Metadata = {
-  title:
-    "Full Veg Menu — 91 Sabji, Paneer, Dal, Roti & Thali | Jhotwara, Vidyadhar Nagar & Benar Rd Jaipur",
+  title: "Veg Menu: 91 Sabji, Paneer & Thali",
   description:
-    "Browse 91 pure vegetarian dishes at Shree Ram Pavitra Bhojanalaya near Jhotwara, Vidyadhar Nagar (Vidhyadhar Nagar) & Benar Rd, Jaipur: Shahi Paneer, Kadai Paneer, Dal Makhani, Dal Baati, Sev Tamatar, Aloo Gobi, Tandoori Roti, Butter Naan & Rajasthani Thali.",
+    "91 pure veg dishes near Jhotwara, Vidyadhar Nagar & Benar Rd, Jaipur: Shahi Paneer, Dal Makhani, Dal Baati, Tandoori Roti & Rajasthani Thali.",
   keywords: [
     "Shree Ram Pavitra Bhojanalaya Menu",
     "Pure Veg Menu Jhotwara Jaipur",

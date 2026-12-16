@@ -59,12 +59,12 @@ export default function GalleryGrid() {
                 <Expand className="h-4 w-4" aria-hidden="true" />
               </span>
               <div className="absolute bottom-3.5 left-4 right-4 text-white">
-                <span className="inline-block rounded-full bg-primary px-3 py-1 text-[11px] font-semibold shadow-xs">
+                <span className="inline-block rounded-full bg-primary-dark px-3 py-1 text-[11px] font-semibold shadow-xs">
                   {item.tag}
                 </span>
-                <h3 className="mt-1.5 font-serif text-lg font-bold leading-snug">
+                <h2 className="mt-1.5 font-serif text-lg font-bold leading-snug">
                   {item.title}
-                </h3>
+                </h2>
               </div>
             </div>
           </button>
