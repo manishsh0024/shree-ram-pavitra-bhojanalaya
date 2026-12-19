@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     template: `%s | ${restaurantInfo.englishName}`,
   },
   description:
-    "100% Pure Veg Restaurant & Dhaba on Benar Rd near Jhotwara, Vidyadhar Nagar & Niwaru Rd, Jaipur. Fresh Paneer Sabji, Dal Baati, Tandoori Roti & Thali.",
+    "100% Pure Veg Restaurant & Dhaba near Jhotwara & Vidyadhar Nagar, Jaipur. Daily Paneer, Roti & Thali + 20+ Pre-Order Dal Baati Churma & Puri Sabji.",
   keywords: [
     "Shree Ram Pavitra Bhojanalaya",
     "श्री राम पवित्र भोजनालय",
@@ -60,7 +60,9 @@ export const metadata: Metadata = {
     "Niwaru Road Pure Veg Restaurant",
     "Kalwar Road Family Dhaba",
     "Rajasthani Thali Jaipur",
-    "Dal Baati Near Jhotwara",
+    "Dal Baati Churma Pre-Order Jaipur",
+    "Puri Sabji Bulk Order Jaipur",
+    "Pure Veg Bulk Orders 20+ Guests Jaipur",
     "Shahi Paneer Kadai Paneer Jaipur",
     "Shree Ram Special Paneer",
   ],
@@ -112,8 +114,11 @@ export const metadata: Metadata = {
       }
     : {}),
   icons: {
-    icon: "/favicon.png",
-    apple: "/favicon.png",
+    icon: [
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
 };
 
@@ -160,7 +165,8 @@ const restaurantJsonLd = {
   knowsAbout: [
     "Pure Vegetarian Restaurant Jhotwara Jaipur",
     "Family Dhaba Vidyadhar Nagar Jaipur",
-    "Rajasthani Thali and Dal Baati",
+    "Rajasthani Thali and Pre-Order Dal Baati Churma (20+ Guests)",
+    "Bulk Event Orders and Puri Sabji Catering Jaipur",
     "Paneer Special Sabji and Seasonal Indian Sabji",
   ],
   address: {

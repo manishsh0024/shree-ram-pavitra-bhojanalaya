@@ -259,7 +259,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Matar Masala",
     description: "Sweet green peas simmered in flavorful spice blend",
     category: "Mashala Special",
-    image: "https://c.ndtvimg.com/gws/ms/try-degi-matar-masala-recipe-for-lunch/assets/17.jpeg?1734077738",
+    image: "/images/dishes/matar-masala.jpg",
   },
   {
     id: 27,
@@ -390,7 +390,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Dahi Fry",
     description: "Tempered spiced curd curry with curry leaves and cumin",
     category: "Sada/Seasonal Sabji",
-    image: "https://hebbarskitchen.com/wp-content/uploads/2020/12/dahi-tadka-recipe-dahi-tikhari-dahi-ka-tadka-tadke-wali-dahi-1-scaled.jpeg",
+    image: "/images/dishes/dahi-fry.jpg",
   },
   {
     id: 43,
@@ -592,7 +592,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Gobhi Paratha",
     description: "Wholesome spiced cauliflower stuffed flatbread",
     category: "Roti/Nan/Paratha",
-    image: "https://images.archanaskitchen.com/images/recipes/indian/main-course/indian-bread-recipes-roti-paratha-naan-puri/paratha-recipes/Palak_and_Paneer_Stuffed_Paratha_Recipe_1022_c48799a356.jpg",
+    image: "/images/dishes/gobhi-paratha.jpg",
   },
   {
     id: 68,
@@ -676,7 +676,7 @@ export const menuItems: MenuItem[] = [
     englishName: "Green Salad",
     description: "Crisp seasonal cucumber, carrot, tomato, and lemon platter",
     category: "Salad/Papad",
-    image: "https://hebbarskitchen.com/wp-content/uploads/mainPhotos/kachumber-salad-recipe-kuchumber-salad-recipe-onion-cucumber-salad-2.jpeg",
+    image: "/images/dishes/green-salad.jpg",
   },
   {
     id: 78,
@@ -902,6 +902,42 @@ export const restaurantInfo = {
   ],
 };
 
+export interface PreOrderItem {
+  id: string;
+  name: string;
+  englishName: string;
+  badge: string;
+  minGuests: string;
+  description: string;
+  image: string;
+  alt: string;
+}
+
+export const preOrderItems: readonly PreOrderItem[] = [
+  {
+    id: "dal-baati-churma",
+    name: "दाल बाटी चूरमा",
+    englishName: "Dal Baati Churma",
+    badge: "On Pre-Order Only",
+    minGuests: "20+ Guests",
+    description:
+      "Traditional Rajasthani ghee-soaked baked baatis, spiced dal, sweet churma, and garlic chutney — freshly prepared exclusively on advance order for family functions, pujas, and group feasts (not served daily walk-in).",
+    image: "/images/dishes/dal-baati-churma.jpg",
+    alt: "Authentic Rajasthani Dal Baati Churma thali available on pre-order for 20+ guests at Shree Ram Pavitra Bhojanalaya Jaipur",
+  },
+  {
+    id: "puri-sabji",
+    name: "पूरी सब्जी",
+    englishName: "Puri Sabji",
+    badge: "Bulk / Event Order",
+    minGuests: "20+ Guests",
+    description:
+      "Hot golden puffed pooris paired with homestyle spiced potato & seasonal sabji — ideal for 20+ guests, birthday gatherings, bhandaras, office lunches, and religious ceremonies in Jaipur.",
+    image: "/images/dishes/puri-sabji.jpg",
+    alt: "Fresh golden Puri Sabji prepared for bulk orders of 20+ people at Shree Ram Pavitra Bhojanalaya Jaipur",
+  },
+];
+
 export interface LocalArea {
   name: string;
   hindi: string;
@@ -922,7 +958,7 @@ export const jaipurServiceAreas: readonly LocalArea[] = [
   {
     name: "Vidyadhar Nagar (Vidhyadhar Nagar)",
     hindi: "विद्याधर नगर",
-    note: "Trusted destination for pure veg paneer, dal baati & Rajasthani thali",
+    note: "Trusted destination for pure veg paneer, Rajasthani thali & 20+ pre-orders",
   },
   {
     name: "Niwaru Road & Kalwar Road",
@@ -957,7 +993,13 @@ export const localFaqs: readonly LocalFaq[] = [
     question:
       "What Paneer Sabji, Masala Sabji, Dal, Roti, and Thali dishes are available on the menu?",
     answer:
-      "Our 91-dish pure veg menu includes Paneer Specials (Shree Ram Special Paneer, Shahi Paneer, Kadai Paneer, Paneer Butter Masala, Matar Paneer, Palak Paneer), Masala Specials (Kaju Curry, Malai Kofta, Dal Makhani, Dal Fry, Chana Masala), Sada & Seasonal Sabjis (Sev Tamatar, Gatta Masala, Aloo Gobi, Bhindi Masala, Mix Veg, Dal Baati), fresh Tawa & Tandoori Roti, Butter Naan, Missi Roti, Jeera Rice, Veg Biryani, Raita, Lassi, and Rajasthani / Shree Ram Special Thalis.",
+      "Our 91-dish daily pure veg menu includes Paneer Specials (Shree Ram Special Paneer, Shahi Paneer, Kadai Paneer, Paneer Butter Masala, Matar Paneer, Palak Paneer), Masala Specials (Kaju Curry, Malai Kofta, Dal Makhani, Dal Fry, Chana Masala), Sada & Seasonal Sabjis (Sev Tamatar, Gatta Masala, Aloo Gobi, Bhindi Masala, Mix Veg), fresh Tawa & Tandoori Roti, Butter Naan, Missi Roti, Jeera Rice, Veg Biryani, Raita, Lassi, and Rajasthani / Shree Ram Special Thalis.",
+  },
+  {
+    question:
+      "Are Dal Baati Churma and Puri Sabji available daily, or for bulk orders (20+ people)?",
+    answer:
+      "Dal Baati Churma and Puri Sabji are prepared freshly on advance pre-order only — they are not kept ready for daily walk-in orders. We accept bulk and event orders for 20 or more guests (family functions, pujas, parties, office meals, and bhandaras) with custom sabji, roti, rice, and thali combinations. Call +91 9358752231 or message us on WhatsApp in advance to book your order.",
   },
   {
     question: "What are the opening hours and seating facilities?",

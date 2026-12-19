@@ -18,6 +18,7 @@ import {
   jaipurServiceAreas,
   localFaqs,
   menuItems,
+  preOrderItems,
   restaurantInfo,
 } from "@/data/restaurant";
 import DishImage from "@/components/DishImage";
@@ -617,6 +618,80 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 7.5 Pre-Order & Bulk Orders (20+ Guests — Dal Baati Churma, Puri Sabji & Events) */}
+      <section id="bulk-orders" className="border-b border-border/70 bg-background py-14 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div className="max-w-2xl">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-secondary px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-primary-deep">
+                <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                Advance Order Only • 20+ Guests
+              </span>
+              <h2 className="mt-2.5 font-serif text-3xl font-bold text-foreground sm:text-4xl">
+                Bulk &amp; Pre-Order Specials for Events
+              </h2>
+              <p className="mt-2 text-sm sm:text-base text-muted-foreground">
+                Planning a puja, birthday, family gathering, office lunch, or bhandara for 20 or more people? We prepare fresh, pure vegetarian bulk orders on advance booking — including <strong className="text-foreground">Dal Baati Churma</strong>, <strong className="text-foreground">Puri Sabji</strong>, and custom thali meals.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={`tel:${restaurantInfo.contact.phone}`}
+                className="inline-flex min-h-12 items-center gap-2 rounded-full bg-primary-dark px-6 py-3 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-primary-deep"
+              >
+                <Phone className="h-4 w-4" aria-hidden="true" />
+                <span>Call for Bulk Order</span>
+              </a>
+              <a
+                href={`https://wa.me/${restaurantInfo.contact.phoneRaw}?text=${encodeURIComponent(
+                  "Namaste! I want to inquire about a bulk pre-order (20+ guests) for Dal Baati Churma / Puri Sabji."
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center gap-2 rounded-full border border-primary/35 bg-surface px-6 py-3 text-sm font-semibold text-primary-deep shadow-xs transition-colors hover:bg-primary-dark hover:text-white"
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <span>WhatsApp Us</span>
+              </a>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            {preOrderItems.map((item) => (
+              <article
+                key={item.id}
+                className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface p-2 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/35 hover:shadow-md sm:flex-row"
+              >
+                <div className="relative aspect-[4/3] w-full shrink-0 overflow-hidden rounded-2xl bg-secondary sm:w-56 sm:aspect-auto">
+                  <DishImage
+                    src={item.image}
+                    alt={item.alt}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <span className="absolute left-3 top-3 rounded-full bg-primary-dark px-2.5 py-1 text-[11px] font-semibold text-white shadow-xs">
+                    {item.minGuests}
+                  </span>
+                </div>
+                <div className="flex flex-1 flex-col justify-center px-4 pb-4 pt-4 sm:py-4 sm:px-5">
+                  <span className="mb-2 inline-block w-fit rounded-full bg-secondary px-2.5 py-0.5 text-[11px] font-semibold text-primary-deep">
+                    {item.badge}
+                  </span>
+                  <h3 className="font-serif text-2xl font-bold text-foreground leading-snug">
+                    {item.name}
+                  </h3>
+                  <p className="text-xs font-semibold tracking-wide text-primary-dark">
+                    {item.englishName}
+                  </p>
+                  <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">
+                    {item.description}
+                  </p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 8. Jaipur Areas Served & Local FAQ (Hyperlocal SEO + Rich Results) */}
       <section id="faq" className="border-b border-border/70 bg-background py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
@@ -629,7 +704,7 @@ export default function HomePage() {
                 Pure Veg Family Dining Across Jhotwara, Vidyadhar Nagar &amp; Benar Rd
               </h2>
               <p className="mt-2.5 text-sm sm:text-base text-muted-foreground">
-                Whether you&apos;re looking for a clean family restaurant, hygienic pure veg dhaba, fresh Paneer Sabji, Dal Baati, or Rajasthani Thali in Jaipur, guests visit us daily from:
+                Whether you&apos;re looking for a clean family restaurant, hygienic pure veg dhaba, fresh Paneer Sabji, Rajasthani Thali, or 20+ pre-order Dal Baati Churma &amp; Puri Sabji in Jaipur, guests visit us daily from:
               </p>
             </div>
 

@@ -127,7 +127,8 @@ export default function ContactForm() {
           <option value="2 Guests">Table for 2 Guests</option>
           <option value="4-6 Guests (Family Hall)">Family Hall (4–6 Guests)</option>
           <option value="Large Group / Family Gathering">Large Group / Family Gathering</option>
-          <option value="Takeaway / Bulk Order">Takeaway / Bulk Meal Inquiry</option>
+          <option value="Bulk / Pre-Order (20+ Guests)">Bulk / Pre-Order (20+ Guests: Dal Baati Churma, Puri Sabji)</option>
+          <option value="Takeaway / Parcel">Takeaway / Parcel Inquiry</option>
           <option value="General Feedback">General Feedback / Question</option>
         </select>
       </div>
