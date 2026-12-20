@@ -106,7 +106,7 @@ export default function AboutPage() {
             {
               icon: Clock,
               title: "Cooked Fresh Daily",
-              desc: "Prepared to order from 11:00 AM to 11:40 PM every single day.",
+              desc: "Prepared to order from 11:00 AM to 11:45 PM every single day.",
             },
             {
               icon: MapPin,

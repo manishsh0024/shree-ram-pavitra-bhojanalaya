@@ -817,7 +817,7 @@ export const restaurantInfo = {
     email: "sharmadhaba2231@gmail.com",
     address: "Benar Rd, Sarna Doongar, Jaipur, Rajasthan 302012",
     shortAddress: "Benar Rd, Sarna Doongar, Rajasthan 302012",
-    hours: "11:00 AM – 11:40 PM (All Days)",
+    hours: "11:00 AM – 11:45 PM (All Days)",
     mapEmbedUrl:
       "https://maps.google.com/maps?q=27.0101834,75.7166008+(Shree+Ram+Pavitra+Bhojnalaya)&t=&z=16&ie=UTF8&iwloc=&output=embed",
     googleMapsLink:
@@ -968,7 +968,7 @@ export const jaipurServiceAreas: readonly LocalArea[] = [
   {
     name: "Murlipura & Harmada",
     hindi: "मुरलीपुरा व हरमाड़ा",
-    note: "Hygienic Pavitra vegetarian dining open daily till 11:40 PM",
+    note: "Hygienic Pavitra vegetarian dining open daily till 11:45 PM",
   },
   {
     name: "Sikar Road & Dadi Ka Phatak",
@@ -1004,7 +1004,7 @@ export const localFaqs: readonly LocalFaq[] = [
   {
     question: "What are the opening hours and seating facilities?",
     answer:
-      "We are open every day from 11:00 AM to 11:40 PM (Monday to Sunday), offering a spacious indoor family dining hall, comfortable main hall, open-air evening seating, and easy Benar Road parking.",
+      "We are open every day from 11:00 AM to 11:45 PM (Monday to Sunday), offering a spacious indoor family dining hall, comfortable main hall, open-air evening seating, and easy Benar Road parking.",
   },
   {
     question: "Do you offer takeaway / parcel and family or group meal inquiries?",

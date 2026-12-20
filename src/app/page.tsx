@@ -181,7 +181,7 @@ export default function HomePage() {
             <div className="mt-7 inline-flex flex-wrap items-center justify-center gap-x-5 gap-y-2 rounded-2xl border border-border bg-surface/90 px-5 py-2.5 text-xs font-medium text-muted-foreground shadow-xs">
               <span className="inline-flex items-center gap-1.5">
                 <Clock className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
-                Open Daily: 11:00 AM – 11:40 PM
+                Open Daily: 11:00 AM – 11:45 PM
               </span>
               <span className="hidden sm:inline text-border">•</span>
               <span className="inline-flex items-center gap-1.5">

@@ -162,7 +162,7 @@ export default function MenuPage() {
           </h2>
           <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">
             Looking for authentic homemade taste, a hygienic pure veg bhojanalaya, or a family-friendly dhaba near you in Jaipur? Visit{" "}
-            <strong className="text-foreground">Shree Ram Pavitra Bhojanalaya</strong> on Benar Road, Sarna Doongar for hot Tandoori &amp; Tawa Roti, Paneer Butter Masala, Kadai Paneer, Shree Ram Special Paneer, Malai Kofta, Kaju Curry, Sev Tamatar, Gatta Masala, Jeera Rice, Boondi Raita, Sweet Lassi, and wholesome Rajasthani Thalis — open daily from 11:00 AM to 11:40 PM. For groups of <strong className="text-foreground">20+ guests</strong>, we also prepare <strong className="text-foreground">Dal Baati Churma</strong>, <strong className="text-foreground">Puri Sabji</strong>, and custom bulk meals on advance order.
+            <strong className="text-foreground">Shree Ram Pavitra Bhojanalaya</strong> on Benar Road, Sarna Doongar for hot Tandoori &amp; Tawa Roti, Paneer Butter Masala, Kadai Paneer, Shree Ram Special Paneer, Malai Kofta, Kaju Curry, Sev Tamatar, Gatta Masala, Jeera Rice, Boondi Raita, Sweet Lassi, and wholesome Rajasthani Thalis — open daily from 11:00 AM to 11:45 PM. For groups of <strong className="text-foreground">20+ guests</strong>, we also prepare <strong className="text-foreground">Dal Baati Churma</strong>, <strong className="text-foreground">Puri Sabji</strong>, and custom bulk meals on advance order.
           </p>
         </section>
       </div>

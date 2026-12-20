@@ -140,7 +140,7 @@ export default function Footer() {
                 <div>
                   <p className="text-sm font-semibold text-foreground">Open All 7 Days</p>
                   <p className="mt-1 text-sm text-primary-deep font-medium">
-                    11:00 AM – 11:40 PM
+                    11:00 AM – 11:45 PM
                   </p>
                   <p className="mt-2 text-xs text-muted-foreground">
                     Lunch, Family Dinner &amp; Highway Dining Welcome

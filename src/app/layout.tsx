@@ -129,6 +129,9 @@ const restaurantJsonLd = {
   name: restaurantInfo.englishName,
   alternateName: [
     restaurantInfo.name,
+    "Shree Ram Pavitra Bhojnalaya",
+    "Shri Ram Pavitra Bhojnalaya",
+    "Shri Ram Pavitra Bhojnalaya Jaipur",
     "Shree Ram Dhaba Benar Road",
     "Sharma Dhaba Benar Road Jaipur",
   ],
@@ -154,6 +157,7 @@ const restaurantJsonLd = {
     "Vegetarian Dhaba",
   ],
   acceptsReservations: true,
+  hasMap: restaurantInfo.contact.googleMapsLink,
   hasMenu: `${SITE_URL}/menu`,
   areaServed: [
     ...jaipurServiceAreas.map((area) => ({
@@ -195,7 +199,7 @@ const restaurantJsonLd = {
         "Sunday",
       ],
       opens: "11:00",
-      closes: "23:40",
+      closes: "23:45",
     },
   ],
   sameAs: [restaurantInfo.contact.googleReviewUrl],
