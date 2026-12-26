@@ -14,4 +14,4 @@ const restore = (src, targets) => {
 
 restore("assets/logo.b64", ["public/images/logo.webp"]);
 restore("assets/icon.b64", ["public/favicon.png"]);
-restore("assets/favicon.b64", ["src/app/favicon.ico"]);
+restore("assets/favicon.b64", ["public/favicon.ico"]);
